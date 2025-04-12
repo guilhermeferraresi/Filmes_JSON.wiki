@@ -2,7 +2,9 @@
 
 
 <img width="461" alt="image" src="https://github.com/user-attachments/assets/7caecf08-4bd4-4802-95f1-c9b5dfefe3cf" />
+
 Aqui é criado o estado que pode ser alterado, o StatefulWidget, depois ele é instanciado na classe _MovieListScreenState, que vai possuir todo o código carregamento e exibição dos filmes.
+
 
 <img width="421" alt="image" src="https://github.com/user-attachments/assets/91c697d4-faa4-4ec9-bc38-6d8053b80fdd" />
 Cria a lista que futuramente vai armazenar todos os filmes. 
